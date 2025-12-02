@@ -1,0 +1,41 @@
+name: locate-3d
+channels:
+  - conda-forge
+  - pyg
+  - nvidia
+  - pytorch3d
+  - pytorch
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pytest
+  - pillow
+  - numpy=1.26.4
+  - jsonschema
+  - matplotlib
+  - scikit-learn
+  - pandas=2.2.3
+  - ipython
+  - jupyterlab
+  - natsort
+  - opencv
+  - plotly
+  - omegaconf
+  - hydra-core
+  - shutil
+  # PyTorch3D via Conda
+  - pytorch3d=0.7.8=py310_cu121_pyt231
+  - pip:
+      # --- 核心 PyTorch ---
+      - torch==2.3.1 --index-url https://download.pytorch.org/whl/cu121
+      - torchvision==0.18.1 --index-url https://download.pytorch.org/whl/cu121
+      
+      # --- 其他依赖 (难装的都删了，稍后手动装) ---
+      - pyminiply
+      - open3d
+      - git+https://github.com/facebookresearch/segment-anything.git
+      - git+https://github.com/openai/CLIP.git
+      - spconv-cu120
+      - timm 
+      - transformers==4.36.2

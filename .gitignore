@@ -1,0 +1,126 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution and packaging
+.Python
+build/
+develop-eggs/
+dist/
+.eggs/
+*.egg-info/
+*.egg
+MANIFEST
+pip-wheel-metadata/
+
+# Environments (venv, conda, pyenv)
+.env
+.venv
+venv/
+ENV/
+env.bak/
+venv.bak/
+.python-version  # pyenv
+
+# Installer and logs
+pip-log.txt
+pip-delete-this-directory.txt
+*.log
+
+# C extensions
+*.so
+
+# =======================================================
+# 2. LOCATE-3D PROJECT SPECIFIC OUTPUTS
+# =======================================================
+
+# Files/Folders explicitly generated during our pipeline
+# Data Extraction Output (locate3d_RGBD_data/...)
+locate3d_RGBD_data/color/
+locate3d_RGBD_data/depth/
+locate3d_RGBD_data/pose/
+locate3d_RGBD_data/intrinsics/
+
+# Fixed Bag Input Location (Keep bags out of the main repo)
+locate3d_RGBD_data/bag_files/
+
+# Preprocessing/Inference outputs (The scene_001.pt file lives here)
+cache/
+install_files/
+
+# Slurm job outputs and logs
+slurm*.err
+slurm*.out
+
+# Specific training/experiment outputs
+**/output/**
+**/outputs/**
+**/multirun/**
+**/debug_videos/**
+**/object_visualizations/**
+logs/
+dataset_stats/
+
+# Model Weights and Test Data
+*.pth
+*.pb
+*.ply
+
+# =======================================================
+# 3. DATA, TEMP FILES, NOTEBOOKS, AND ASSETS
+# =======================================================
+
+# Raw and Generated Data Files (Keep datasets out of the repo)
+data/
+*.png
+*.mp4
+*.csv
+*.txt
+*.pkl
+*.npy
+*.json.gz  # Habitat scenes
+
+# Temporary files and backup files
+*~
+*~undo-tree~
+core.*
+*.swp         # Vim swap files
+*.DS_Store    # Mac OS system files
+
+# Jupyter/IPython
+.ipynb_checkpoints
+**.ipynb
+profile_default/
+ipython_config.py
+wandb/
+
+# =======================================================
+# 4. IDE / TOOLING
+# =======================================================
+
+# VS Code settings (often user-specific)
+.vscode/
+
+# Testing and Coverage
+htmlcov/
+.tox/
+.nox/
+.coverage*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Mypy / Type Checkers
+.mypy_cache/
+.dmypy.json
+.pyre/
+
+# Web dependencies (if applicable)
+node_modules/
+
+# Deprecated/Temporary Code
+**/deprecated/**
